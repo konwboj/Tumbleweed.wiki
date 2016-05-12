@@ -4,7 +4,7 @@ By default, these items drop from tumbleweeds.
 Weight | Item
 --- | ---
 3 | Bone
-3 | Deadbush
+3 | Dead Bush
 3 | String
 3 | Feather
 3 | Wheat
