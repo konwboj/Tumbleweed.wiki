@@ -1,5 +1,5 @@
 By default, these items drop from tumbleweeds.  
-(Weight is chance to drop in relation to other elements)
+(Weight is chance to drop relative to other elements)
 
 Weight | Item
 --- | ---
